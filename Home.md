@@ -1,6 +1,6 @@
 Welcome to the comfortBnB wiki!
 
-MVP List
++ [MVP List]
 Database Schema
 Sample State
 Frontend Routes and Components
