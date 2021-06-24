@@ -1,6 +1,6 @@
 Welcome to the comfortBnB wiki!
 
-+ [MVP list] (mvp-list)
++ [MVP list](mvp-list)
 
 
 Database Schema
