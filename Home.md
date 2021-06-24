@@ -1,9 +1,7 @@
 Welcome to the comfortBnB wiki!
 
 + [MVP list](mvp-list)
-
-
-Database Schema
-Sample State
-Frontend Routes and Components
-Backend Routes
++ [Database Schema](schema)
++ [Sample State](sample-state)
++ [Frontend Routes and Components](frontend-routes)
++ [Backend Routes](backend-routes)
