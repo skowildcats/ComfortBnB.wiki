@@ -8,13 +8,19 @@ ComfortBnB is a an AirBnB clone that allows users to rent from others or to rent
 * A demo user account will be available for anyone to test out all features on the site
 * Reservation features will only be available to signed in users while anyone can browse listings
 
-## 3. Search for rentals
+## 3. Search for ComfortBnB
 
-* Users will be able to search for rentals in specified locations on specified dates with a specified number of people
+* Users will be able to search for ComfortBnBs in specified locations on specified dates with a specified number of people
+* Location pre-filled to the User's location
+* _**Bonus**_ Recommend nearby ComfortBnBs based on User's location 
 
-## 4. Browse rentals
+## 4. Browse ComfortBnBs
 
-* Users can filter rentals based on location, price, amenities, etc.
+* Users can filter ComfortBnBs based on location, price, amenities, etc.
+* Users can view host's information and reviews left by previous users
+* Rentals will have photos of location and optional brief descriptions along with additional amenities
+* Accurate price calculations with appropriate fees and taxes
+* Users can successfully reserve a ComfortBnB
 * _**Bonus**_ Interactive map GUI that provides a more flexible user experience
 
 
@@ -31,4 +37,6 @@ ComfortBnB is a an AirBnB clone that allows users to rent from others or to rent
 * Host can leave reviews for users
 
 ## Bonus 2. Hosting experiences
+
+* 
 
