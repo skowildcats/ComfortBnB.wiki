@@ -9,6 +9,29 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
+
 ## `reservations`
+| column name      | data type | details                        |
+|------------------|-----------|--------------------------------|
+| `id`             | integer   | not null, primary key          |
+| `length_of_stay` | datetime  | not null                       |
+| `occupants`      | integer   | not null                       |
+| `user_id`        | integer   | not null, indexed, foreign_key |
+| `property_id`    | integer   | not null, indexed, foreign_key |
+| `created_at`     | datetime  | not null                       |
+| `updated_at`     | datetime  | not null                       |
+
+* user_id references user
+* property_id references property
 
 ## `properties`
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `location`   | string    | not null                       |
+| `price`      | integer   | not null                       |
+| `user_id`    | integer   | not null, indexed, foreign_key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* user_id references user, aliased as hosts
