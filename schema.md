@@ -62,3 +62,16 @@
 
 * user_id and host_id references user table, aliased for users and hosts
 * property_id references property
+
+## Bonus `fees`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `location`      | string      | not null                       |
+| `fees`     | integer   | not null|
+| `property_id` | integer   | not null, indexed, foreign_key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+
+* location specific fees and taxes 
