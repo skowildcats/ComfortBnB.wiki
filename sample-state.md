@@ -5,7 +5,6 @@
       1: {
         id: 1,
         username: "joe",
-        authorId: 11,
       },
       2: {
         id: 2,
