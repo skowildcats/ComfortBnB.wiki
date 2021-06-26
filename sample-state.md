@@ -38,11 +38,12 @@
   },
   ui: {
     loading: true/false,
-    modal: true/false
+    modal: true/false,
+    successfulReservation: true/false,
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    signUp: ["Password does not match", "Invalid password"],
+    signUpForm: ["Password does not match", "Invalid password"],
     reservationForm: ["This property isn't available on the selected dates"],
   },
   session: { currentUserId: 2 }
