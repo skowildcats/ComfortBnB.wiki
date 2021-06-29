@@ -29,7 +29,8 @@
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
-| `location`   | string    | not null                       |
+| `longitude`   | integer    | not null                       |
+| `latitude`   | integer    | not null                       |
 | `description`   | text    | not null                       |
 | `amenities`   | array    | not null                       |
 | `price`      | integer   | not null                       |
@@ -45,7 +46,7 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
-| `review`      | text      | not null                       |
+| `body`      | text      | not null                       |
 | `user_id`     | integer   | not null, indexed, foreign_key |
 | `host_id`     | integer   | not null, indexed, foreign_key |
 | `property_id` | integer   | not null, indexed, foreign_key |
