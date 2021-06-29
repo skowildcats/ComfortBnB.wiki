@@ -9,8 +9,7 @@
     * `BnBIndexItem`
 * `/users/:userId`
   * `ProfileComponent`
-  * `ReservationIndex`
-    * `ReservationIndexItem`
+    * `PastReservationIndex`
 * `/reservations/new`
   * `ReservationForm`
 * `/reservations/:reservationId`
