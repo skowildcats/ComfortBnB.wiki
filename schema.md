@@ -14,7 +14,8 @@
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
 | `id`             | integer   | not null, primary key          |
-| `length_of_stay` | datetime  | not null                       |
+| `checkin_date` | datetime  | not null                       |
+| `checkout_date` | datetime  | not null                       |
 | `occupants`      | integer   | not null                       |
 | `user_id`        | integer   | not null, indexed, foreign_key |
 | `property_id`    | integer   | not null, indexed, foreign_key |
