@@ -5,18 +5,9 @@
 | `username`        | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
-| `email`           | string    | not null, indexed, unique |
-| `review_id`           | integer    | not null, indexed, foreign_key |
-| `user_review_id`           | integer    | not null, indexed, foreign_key |
-| `host_review_id`           | integer    | not null, indexed, foreign_key |
-| `reservation_id`           | integer    | not null, indexed, foreign_key |
+| `email`           | string    | not null, indexed, unique |]
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
-
-* review_id references reviews, shows all of a user's reviews
-* user_review_id references reviews, shows all of a reviews given to user
-* host_review_id references reviews, shows all of a reviews given to host
-* reservation_id references reservations, points to all of user's reservations, past, present or future
 
 
 ## `reservations`
