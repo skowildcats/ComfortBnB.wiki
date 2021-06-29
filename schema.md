@@ -29,8 +29,8 @@
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
-| `longitude`   | decimal    | not null                       |
-| `latitude`   | decimal    | not null                       |
+| `longitude`   | decimal    | {:precision=>10, :scale=>6}, null null         |
+| `latitude`   | decimal    | {:precision=>10, :scale=>6}, not null   |
 | `description`   | text    | not null                       |
 | `amenities`   | array    | not null                       |
 | `price`      | integer   | not null                       |
