@@ -38,7 +38,5 @@ ComfortBnB is a an AirBnB clone that allows users to rent from others or to rent
 * View and manage properties
 * Host can leave reviews for users
 
-## Bonus 2. Hosting experiences
-
-* 
+## Bonus 2. Better calendar picker ux
 
