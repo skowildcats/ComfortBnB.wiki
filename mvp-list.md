@@ -16,12 +16,12 @@ ComfortBnB is a an AirBnB clone that allows users to rent from others or to rent
 * Users can view host's information and reviews left by previous users
 * Rentals will have photos of location and optional brief descriptions along with additional amenities
 * Accurate price calculations with appropriate fees and taxes
-* Users can successfully reserve a ComfortBnB
+* Users can successfully reserve a ComfortBnB on valid and available dates
 * _**Bonus**_ Interactive map GUI that provides a more flexible user experience
 * _**Bonus**_ Recommend nearby ComfortBnBs based on User's location 
 
 ## 4. Google Maps 
-* 
+* There's 
 
 ## 5. User Profile (7/15/21, 4 days)
 
