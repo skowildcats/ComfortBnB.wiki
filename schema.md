@@ -54,7 +54,6 @@
 | `id`          | integer   | not null, primary key          |
 | `body`      | text      | not null                       |
 | `user_id`     | integer   | not null, indexed, foreign_key |
-| `host_id`     | integer   | not null, indexed, foreign_key |
 | `property_id` | integer   | not null, indexed, foreign_key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
