@@ -18,7 +18,7 @@
 | `id`             | integer   | not null, primary key          |
 | `checkin_date` | datetime  | not null                       |
 | `checkout_date` | datetime  | not null                       |
-| `occupants`      | integer   | not null                       |
+| `num_guests`      | integer   | not null                       |
 | `user_id`        | integer   | not null, indexed, foreign_key |
 | `property_id`    | integer   | not null, indexed, foreign_key |
 | `created_at`     | datetime  | not null                       |
@@ -31,11 +31,16 @@
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
-| `longitude`   | decimal    | {:precision=>10, :scale=>6}, null null         |
-| `latitude`   | decimal    | {:precision=>10, :scale=>6}, not null   |
+| `lng`   | decimal    | {:precision=>10, :scale=>6}, null null         |
+| `lat`   | decimal    | {:precision=>10, :scale=>6}, not null   |
 | `description`   | text    | not null                       |
-| `amenities`   | array    | not null                       |
+| `max_guests` | integer    | not null                  |
+| `num_bedrooms` | integer    | not null                  |
+| `num_beds` | integer    | not null                  |
+| `num_baths` | integer    | not null                  |
 | `price`      | integer   | not null                       |
+| `city`      | string   | not null                       |
+| `image_urls`    | array   | not null|
 | `user_id`    | integer   | not null, indexed, foreign_key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
