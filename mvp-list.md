@@ -21,7 +21,9 @@ ComfortBnB is a an AirBnB clone that allows users to rent from others or to rent
 * _**Bonus**_ Recommend nearby ComfortBnBs based on User's location 
 
 ## 4. Google Maps 
-* There's 
+* Interactive google maps with custom pins to indicate where the properties are
+* User can go to property detail page from a link on the map infowindow
+* A google map on each detail page to better indicate where the property is
 
 ## 5. User Profile (7/15/21, 4 days)
 
