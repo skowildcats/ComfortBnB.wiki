@@ -5,7 +5,7 @@ ComfortBnB is a an AirBnB clone that allows users to rent from others or to rent
 ## 2. Account creation, login and demo user (7/6/21, 1.5 days)
 
 * Users can create account, sign in and sign out
-* A demo user account will be available for anyone to test out all features on the site
+* A demo user account will be available for anyone to test out all available features on the site
 * Reservation features will only be available to signed in users while anyone can browse listings
 
 ## 3. Search for ComfortBnB (7/8/21, 7 days)
@@ -19,6 +19,9 @@ ComfortBnB is a an AirBnB clone that allows users to rent from others or to rent
 * Users can successfully reserve a ComfortBnB
 * _**Bonus**_ Interactive map GUI that provides a more flexible user experience
 * _**Bonus**_ Recommend nearby ComfortBnBs based on User's location 
+
+## 4. Google Maps 
+* 
 
 ## 5. User Profile (7/15/21, 4 days)
 
